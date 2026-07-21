@@ -1,0 +1,13 @@
+# Dataset (excluded as specified)
+telco_churn.csv
+WA_Fn-UseC_-Telco-Customer-Churn.csv
+*.csv
+
+# Python / Jupyter environment and cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
